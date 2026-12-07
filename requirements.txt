@@ -1,0 +1,7 @@
+matplotlib
+numpy
+PyQt6
+scipy
+pyqtgraph
+
+# Optional: TeX for math labels.
